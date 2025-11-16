@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/sduads/static/css/main.478827d1.css",
+    "main.js": "/sduads/static/js/main.555aaae9.js",
+    "static/media/LLM&chips.png": "/sduads/static/media/LLM&chips.1bcf52b8e15523505e88.png",
+    "static/media/Ch.jpg": "/sduads/static/media/Ch.d2fdfe848a886d73080f.jpg",
+    "static/media/SC.jpg": "/sduads/static/media/SC.8c9bf5eebe85fb8adb4d.jpg",
+    "static/media/toqeer.jpg": "/sduads/static/media/toqeer.ffbdeba4c05730c1d441.jpg",
+    "static/media/ADS-removebg-preview.png": "/sduads/static/media/ADS-removebg-preview.f901ae571b2885da33b3.png",
+    "static/media/SDU-removebg-preview.png": "/sduads/static/media/SDU-removebg-preview.c839115916c68b9aff38.png",
+    "static/media/Muhammad.jpg": "/sduads/static/media/Muhammad.eb11ce6ae73223499214.jpg",
+    "index.html": "/sduads/index.html",
+    "main.478827d1.css.map": "/sduads/static/css/main.478827d1.css.map",
+    "main.555aaae9.js.map": "/sduads/static/js/main.555aaae9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.478827d1.css",
+    "static/js/main.555aaae9.js"
+  ]
+}
